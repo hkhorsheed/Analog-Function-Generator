@@ -10,7 +10,7 @@ This project focuses on designing, simulating, and implementation of an analog f
 
 The circuit was developed incrementally in LTspice before being implemented and tested on a breadboard.
 
-![Function Generator Simulation](images/Elec_Proj1_Circ1.4_Sim.webp)
+![Function Generator Simulation](images/Elec_Proj1_Circ1.4_Sim.png)
 
 ## Features
 
@@ -44,15 +44,15 @@ The circuit was developed incrementally in LTspice before being implemented and 
 
 ### Square and Triangle Wave Generation
 
-![Oscillator Simulation](images/Elec_Proj1_Circ1.2_Sim.webp)
+![Oscillator Simulation](images/Elec_Proj1_Circ1.2_Sim.png)
 
 ### Triangle-to-Sine Waveform Shaping
 
-![Diode Shaping Simulation](images/Elec_Proj1_Circ1.3_Sim.webp)
+![Diode Shaping Simulation](images/Elec_Proj1_Circ1.3_Sim.png)
 
 ### Waveform Summing
 
-![Summing Amplifier Simulation](images/Elec_Proj1_Summer_Sim.webp)
+![Summing Amplifier Simulation](images/Elec_Proj1_Summer_Sim.png)
 
 ## Results
 
